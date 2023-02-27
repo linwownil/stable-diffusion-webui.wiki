@@ -8,6 +8,7 @@
 2. [NVIDIA](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-NVidia-GPUs)
    - [Xformers](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Xformers)
 3. [AMD](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-AMD-GPUs)
+   - [Arch Linux](https://github.com/linwownil/stable-diffusion-webui/wiki/Install-on-AMD-and-Arch-Linux)
 4. [Apple Silicon](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Installation-on-Apple-Silicon)
 
 ##### Usage

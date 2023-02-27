@@ -33,6 +33,10 @@ If you have 4-6gb vram, try adding these flags to `webui-user.bat` like so:
 
 *Certain cards like the Radeon RX 6000 Series and the RX 500 Series will function normally without the option `--precision full --no-half`, saving plenty of vram. (noted [here](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues/5468).)
 
+# Distribution specific Installation
+
+- [Arch Linux](https://github.com/linwownil/stable-diffusion-webui/wiki/Install-on-AMD-and-Arch-Linux)
+
 # Running natively
 
 Execute the following:
